@@ -1,0 +1,17 @@
+{
+  "name": "Kıraathane",
+  "short_name": "Kıraathane",
+  "description": "Çay ocağından meşhur kıraathaneye: çay demle, kahve pişir, tavla ver, dükkânını büyüt.",
+  "lang": "tr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#4a1611",
+  "theme_color": "#4a2a16",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
